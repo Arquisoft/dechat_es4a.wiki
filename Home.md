@@ -13,7 +13,7 @@ this is a temporal welcome page, with important links for the present discussion
 * More arc42: https://docs.arc42.org/home/
 
 ## REST:
-*REST's wikipedia page: http://en.wikipedia.org/wiki/Representational_State_Transfer
-*thread in StackOverflow explaining what REST is in a simple way: https://stackoverflow.com/questions/2190836/what-is-the-difference-between-http-and-rest
+* REST's wikipedia page: http://en.wikipedia.org/wiki/Representational_State_Transfer
+* thread in StackOverflow explaining what REST is in a simple way: https://stackoverflow.com/questions/2190836/what-is-the-difference-between-http-and-rest
 
 
