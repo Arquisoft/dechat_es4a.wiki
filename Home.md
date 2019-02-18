@@ -15,5 +15,6 @@ this is a temporal welcome page, with important links for the present discussion
 ## REST:
 * REST's wikipedia page: http://en.wikipedia.org/wiki/Representational_State_Transfer
 * thread in StackOverflow explaining what REST is in a simple way: https://stackoverflow.com/questions/2190836/what-is-the-difference-between-http-and-rest
-
+## Testing
+* Possible tool for our testing https://mochajs.org/
 
