@@ -17,4 +17,5 @@ this is a temporal welcome page, with important links for the present discussion
 * thread in StackOverflow explaining what REST is in a simple way: https://stackoverflow.com/questions/2190836/what-is-the-difference-between-http-and-rest
 ## Testing
 * Possible tool for Javascript testing https://mochajs.org/
-
+* example Project with testing provided by teacher: https://github.com/Arquisoft/dechat_0
+* example Project with testing provided by teacher (js): https://github.com/Arquisoft/dechatjs_0
