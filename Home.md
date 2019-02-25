@@ -21,4 +21,7 @@ this is a temporal welcome page, with important links for the present discussion
 * example Project with testing provided by teacher (js): https://github.com/Arquisoft/dechatjs_0
 ## Revision
 * github contribution revision tool: https://github.com/ejwa/gitinspector
+## React
+* https://reactjs.org/tutorial/tutorial.html
+* https://codepen.io/anon/pen/aMbvzP
 
