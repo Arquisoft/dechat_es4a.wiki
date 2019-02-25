@@ -6,6 +6,7 @@ this is a temporal welcome page, with important links for the present discussion
 * Angular Solid app tutorial: (typescript): https://angular.io/tutorial/
 * Solid's git: https://github.com/solid/solid
 * Solid forums (good for checking out a few threads to learn): https://forum.solidproject.org/
+* https://github.com/solid/query-ldflex
 
 ## Documentation:
 * AsciiDoctor tutorial:  https://asciidoctor.org/docs/user-manual/
