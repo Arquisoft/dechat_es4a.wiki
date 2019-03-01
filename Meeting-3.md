@@ -8,6 +8,7 @@ Date: 01/03/2019
 * Aida María González
 # Topics:
 Discussion about changing the technology we are going to use: React vs Angular
+
 Methology Scrum. Create backlog.
 
 
