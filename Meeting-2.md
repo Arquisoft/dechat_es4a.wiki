@@ -2,12 +2,12 @@
 ### Written by Jaime Fernandez Suarez
 
 ## Members present: 
-Aida Maria Gonzalez
-Elena Puga
-David Canle
-Alberto Nuñez
-German Iglesias
-Jaime Fernández
+* Aida Maria Gonzalez
+* Elena Puga
+* David Canle
+* Alberto Nuñez
+* German Iglesias
+* Jaime Fernández
 
 ## Topics
 * Discussed the possible technologies to use in development: Angular and React come to mind
