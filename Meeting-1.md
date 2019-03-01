@@ -19,3 +19,5 @@
 	Creating Issues.
 	Starting documentation.
 			
+## Author:
+        Elena Puga
