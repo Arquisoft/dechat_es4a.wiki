@@ -7,6 +7,7 @@ this is a temporal welcome page, with important links for the present discussion
 * Solid's git: https://github.com/solid/solid
 * Solid forums (good for checking out a few threads to learn): https://forum.solidproject.org/
 * https://github.com/solid/query-ldflex
+* https://github.com/pheyvaer/solid-chess
 
 ## Documentation:
 * AsciiDoctor tutorial:  https://asciidoctor.org/docs/user-manual/
@@ -16,12 +17,15 @@ this is a temporal welcome page, with important links for the present discussion
 ## REST:
 * REST's wikipedia page: http://en.wikipedia.org/wiki/Representational_State_Transfer
 * thread in StackOverflow explaining what REST is in a simple way: https://stackoverflow.com/questions/2190836/what-is-the-difference-between-http-and-rest
+
 ## Testing
 * Possible tool for Javascript testing https://mochajs.org/
 * example Project with testing provided by teacher: https://github.com/Arquisoft/dechat_0
 * example Project with testing provided by teacher (js): https://github.com/Arquisoft/dechatjs_0
+
 ## Revision
 * github contribution revision tool: https://github.com/ejwa/gitinspector
+
 ## React
 * https://reactjs.org/tutorial/tutorial.html
 * https://codepen.io/anon/pen/aMbvzP
