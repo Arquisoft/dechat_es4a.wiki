@@ -8,6 +8,7 @@ this is a temporal welcome page, with important links for the present discussion
 * Solid forums (good for checking out a few threads to learn): https://forum.solidproject.org/
 * https://github.com/solid/query-ldflex
 * https://github.com/pheyvaer/solid-chess
+* https://github.com/linkeddata/rdflib.js
 
 ## Documentation:
 * AsciiDoctor tutorial:  https://asciidoctor.org/docs/user-manual/
