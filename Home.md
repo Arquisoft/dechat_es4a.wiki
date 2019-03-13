@@ -9,7 +9,7 @@ this is a temporal welcome page, with important links for the present discussion
 * https://github.com/solid/query-ldflex
 * https://github.com/pheyvaer/solid-chess
 * https://github.com/linkeddata/rdflib.js
-
+* https://github.com/jeff-zucker/solid-file-client
 ## Documentation:
 * AsciiDoctor tutorial:  https://asciidoctor.org/docs/user-manual/
 * Arc42 overview: https://arc42.org/overview/
