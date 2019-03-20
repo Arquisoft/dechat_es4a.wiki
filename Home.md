@@ -10,8 +10,7 @@ this is a temporal welcome page, with important links for the present discussion
 * https://github.com/pheyvaer/solid-chess
 * https://github.com/linkeddata/rdflib.js
 * https://github.com/jeff-zucker/solid-file-client
-* https://www.kanzaki.com/works/2006/misc/0308turtle.html
-https://github.com/solid/chat-pane
+* https://github.com/solid/chat-pane
 ## Documentation:
 * AsciiDoctor tutorial:  https://asciidoctor.org/docs/user-manual/
 * Arc42 overview: https://arc42.org/overview/
@@ -32,4 +31,7 @@ https://github.com/solid/chat-pane
 ## React
 * https://reactjs.org/tutorial/tutorial.html
 * https://codepen.io/anon/pen/aMbvzP
+## Turtle
+* https://github.com/rdfjs/N3.js
+* https://www.kanzaki.com/works/2006/misc/0308turtle.html
 
