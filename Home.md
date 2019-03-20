@@ -24,6 +24,8 @@ this is a temporal welcome page, with important links for the present discussion
 * Possible tool for Javascript testing https://mochajs.org/
 * example Project with testing provided by teacher: https://github.com/Arquisoft/dechat_0
 * example Project with testing provided by teacher (js): https://github.com/Arquisoft/dechatjs_0
+* Jasmine node package: https://jasmine.github.io/2.0/node.html
+* Karma testing environment: https://karma-runner.github.io/latest/index.html
 
 ## Revision
 * github contribution revision tool: https://github.com/ejwa/gitinspector
