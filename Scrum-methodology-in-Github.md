@@ -19,4 +19,8 @@ To represent the priorities of the issues of the backlog we will use tags. We ha
 
 We will imitate the Scrum state or percentage done with the funcionality we can see of the milestone by the issues done and also will have a burnchart imitation provided by Github at Insights.
 
+## Dashboard
+
+We will use the Project dashboard at _Projects=>Chat_ to see and show how our issues are going by moving the issue from one state to another. This way we will have a very visual way of knowing what we need to do yet, what is being done, and what is already done.
+
 
