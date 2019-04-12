@@ -1,11 +1,11 @@
 Date: 11/04/2019
 ## Attendances
-David Canle Roza
-Elena Puga Pascual
- Jaime Fernández Suárez
- Germán Iglesias Ramos
- Aida Maria González
- Alberto Núñez García
+* David Canle Roza
+* Elena Puga Pascual
+* Jaime Fernández Suárez
+* Germán Iglesias Ramos
+* Aida Maria González
+* Alberto Núñez García
 ## Topics
 
 - Discussion about the new tasks to do in the last sprint.
