@@ -1,4 +1,4 @@
-== Attendances
+## Attendances
 
 David Canle Roza
 Elena Puga Pascual
@@ -7,11 +7,11 @@ Germán Iglesias Ramos
 Alberto Núñez García
 Aida Maria González
 
-== Topics
+## Topics
 
 - Discussion about the new tasks to do in the last sprint.
 - Assignment of the new tasks.
 - Talk about how the differents parts of the application work.
 
-== Author
+## Author
 Alberto Núñez García. 
