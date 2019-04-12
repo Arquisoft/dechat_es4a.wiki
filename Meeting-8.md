@@ -1,12 +1,10 @@
 ## Attendances
-
-David Canle Roza
-Elena Puga Pascual
-Jaime Fernández Suarez
-Germán Iglesias Ramos
-Alberto Núñez García
-Aida Maria González
-
+ David Canle Roza
+ Elena Puga Pascual
+ Jaime Fernández Suarez
+ Germán Iglesias Ramos
+ Alberto Núñez García
+ Aida Maria González
 ## Topics
 
 - Discussion about the new tasks to do in the last sprint.
