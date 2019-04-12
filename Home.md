@@ -1,5 +1,5 @@
 # Welcome to the dechat_es4a wiki!
-this is the welcome page to our project app, a decentralized chat based on SOLID technology and Angular that we are going to present to the people at [inrupt](https://inrupt.com/) based on their vision of a decentralized web. we are 6 students of the University of Oviedo working on this project:
+this is the welcome page to our project app, a decentralized chat based on SOLID technology and Angular that we are going to present to the people at [inrupt](https://Inrupt.com/) based on their vision of a decentralized web. we are 6 students of the University of Oviedo working on this project:
 
 - [Aida María González](https://github.com/Lisa159).
 - [David Canle Roza](https://github.com/davidcanle).
