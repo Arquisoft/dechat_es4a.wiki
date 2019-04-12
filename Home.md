@@ -8,4 +8,4 @@ this is the welcome page to our project app, a decentralized chat based on SOLID
 - https://github.com/giramos[Germán Iglesias Ramos].
 - https://github.com/albertong98[Alberto Núñez García].
 
-this project is also part of the [Software Architecture Course](https://arquisoft.github.io/)  [http://ingenieriainformatica.uniovi.es/web/ingenieriainformatica/infoacademica/grado]of the (Software Engineering degree at the School of Computer Science Engineering) in Oviedo that all of the contributors are coursing 
+this project is also part of the [Software Architecture Course](https://arquisoft.github.io/)  of the [Software Engineering degree at the School of Computer Science Engineering](http://ingenieriainformatica.uniovi.es/web/ingenieriainformatica/infoacademica/grado) in Oviedo that all of the contributors are coursing 
