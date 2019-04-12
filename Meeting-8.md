@@ -1,7 +1,7 @@
 Date: 11/04/2019
 ## Attendances
- David Canle Roza
- Elena Puga Pascual
+David Canle Roza
+Elena Puga Pascual
  Jaime Fernández Suárez
  Germán Iglesias Ramos
  Aida Maria González
