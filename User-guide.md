@@ -17,4 +17,7 @@ You will need to log in if you have an account, or you will need to register for
 * Once the provider is chosen, the user will have to click on the "_go_" button, so that the server approves the login and thus access the chat, but if the server denies the login, the user will not have access to our chat
 
 ![](https://github.com/Arquisoft/dechat_es4a/blob/iss101/src/assets/images/pag_inicio02.png)
+
+![](https://github.com/Arquisoft/dechat_es4a/blob/iss101/src/assets/images/pag_inicio03.png)
 ***
+#### Register
