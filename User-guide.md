@@ -34,4 +34,19 @@ You will need to log in if you have an account, or you will need to register for
 ![](https://github.com/Arquisoft/dechat_es4a/blob/iss101/src/assets/images/pag_registro02.png)
 
 ***
+## Send messages
+In order to send a message the user has to be logged in and have friends added
+1. Firstly, the user must click on the "Start chatting!" button or on the menu bar at the top of the view in the "Chat" box
 
+![](https://github.com/Arquisoft/dechat_es4a/blob/iss101/src/assets/images/pag_chat.png)
+
+![](https://github.com/Arquisoft/dechat_es4a/blob/iss101/src/assets/images/pag_chat01.png)
+
+2. The chat page has two main sections, the friends list and the chat box
+*  To chat with a friend, the user selects a user from the list
+*  If a chat is already selected, the previous messages will be loaded
+
+![](https://github.com/Arquisoft/dechat_es4a/blob/iss101/src/assets/images/pag_chat02.png)
+
+3. When a chat is loaded, the user can start talking to the selected friend by typing in the text box at the bottom of the chat box
+4. The user clicks "Send" (this action can also be done by pressing the Enter key) and then the message will be written to the sender's POD. Then, the other user application can read the messages from the sender's POD and display them.
