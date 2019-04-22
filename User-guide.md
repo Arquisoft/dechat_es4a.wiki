@@ -21,3 +21,17 @@ You will need to log in if you have an account, or you will need to register for
 ![](https://github.com/Arquisoft/dechat_es4a/blob/iss101/src/assets/images/pag_inicio03.png)
 ***
 #### Register
+* If the user does not have an account in Solid, he must click on the "_register_" button
+
+![](https://github.com/Arquisoft/dechat_es4a/blob/iss101/src/assets/images/pag_registro.png)
+
+* In the following view, you will have to choose one of the two registration options, either with the _Inrupt_ provider or with _Solid Community_
+
+![](https://github.com/Arquisoft/dechat_es4a/blob/iss101/src/assets/images/pag_registro01.png)
+
+* The user must complete the registration form
+
+![](https://github.com/Arquisoft/dechat_es4a/blob/iss101/src/assets/images/pag_registro02.png)
+
+***
+
